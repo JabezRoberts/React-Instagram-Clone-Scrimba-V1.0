@@ -40,7 +40,7 @@ This project focuses on building a functional, modern UI using React fundamental
 
 - **React**
 - **JavaScript (ES6+)**
-- **CSS3 / HTML5**
+- **Tailwind / React V16**
 - **Vite / CRA** (depending on setup)
 - **Scrimba Environment**
 
