@@ -1,0 +1,17 @@
+{
+  "name": "Scrim-s01u9o2",
+  "description": "https://scrimba.com/build-an-instagram-clone-in-react-c01g/~037",
+  "scripts": {
+    "watch": "webpack -w",
+    "build": "webpack"
+  },
+  "dependencies": {
+    "react": "16.14.0",
+    "react-dom": "16.14.0",
+    "date-fns": "2.16.1",
+    "react-router-dom": "5.2.0",
+    "react-loading-skeleton": "2.1.1",
+    "webpack": "^2.0"
+  },
+  "devDependencies": {}
+}
